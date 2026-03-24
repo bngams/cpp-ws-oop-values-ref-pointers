@@ -1,0 +1,27 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled executables
+*.exe
+*.out
+*.app
+bank
+creature
+
+# Debug symbols
+*.dSYM/
+
+# Compiler-generated files
+*.d
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*~
+*.swp
+*.swo

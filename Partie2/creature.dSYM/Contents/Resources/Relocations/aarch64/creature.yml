@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/bngams/Courses/cesi/cpia2-25/poo/ws1/Partie2/creature'
+relocations:     []
+...
